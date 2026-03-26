@@ -23,7 +23,7 @@ export default function About() {
 
         {/* Description */}
         <p className="mt-8 text-gray-400 text-lg leading-relaxed max-w-2xl mx-auto">
-          At SharpCuts, we believe a haircut is more than a service — it’s a
+          At LLBross, we believe a haircut is more than a service — it’s a
           statement. Our barbers blend craftsmanship with creativity, delivering
           clean, precise cuts in a relaxed, modern environment. Every detail
           matters, and every client leaves looking sharp and feeling confident.
@@ -31,7 +31,7 @@ export default function About() {
 
         {/* Signature */}
         <div className="mt-10 text-[#d4af37] font-medium tracking-wide">
-          — The SharpCuts Team
+          — The LLBross Team
         </div>
       </div>
     </section>
